@@ -1,0 +1,11 @@
+SOMATOM protocol printout
+Protocol: Abdomen Pelvis w contrast
+Scan mode Spiral  kV 100  Quality ref. mAs 180  CARE Dose4D
+Rot. time 0.5 s  Pitch 0.8  Collimation 128 x 0.6 mm
+CTDIvol 9.2 mGy
+Recon 1 Axial Slice 5.0 mm Increment 5.0 Kernel Br40 ADMIRE 3 FoV 380 mm
+Recon 2 Coronal Slice 3.0 mm Increment 3.0 Kernel Br40 ADMIRE 3 FoV 380 mm
+Protocol: Head Routine
+Sequence  kV 120  Quality ref. mAs 300
+Rot. time 1.0 s Collimation 64 x 0.6 mm  CTDIvol 48 mGy
+Recon 1 Axial Slice 4.0 mm Increment 4.0 Kernel Hr38 ADMIRE 3 FoV 220 mm

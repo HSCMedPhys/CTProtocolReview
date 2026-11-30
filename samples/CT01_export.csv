@@ -1,0 +1,4 @@
+Protocol Name,Scan Type,kVp,Dose Modulation,Dose Reference,mA min,mA max,Rotation Time,Pitch,Collimation,Scan FOV,CTDIvol,Plane,Slice Thickness,Interval,Kernel,IR Type,IR Level,DFOV
+Abdomen Pelvis w Contrast,Helical,120,SmartmA,28,80,500,0.6,0.984,64x0.625,Large Body,11.5,Axial,5,5,STANDARD,ASiR-V,40%,38
+Abdomen Pelvis w Contrast,,,,,,,,,,,,Coronal,3,3,STANDARD,ASiR-V,40%,38
+Head Routine wo,Axial,120,SmartmA,3.5,100,380,1,,64x0.625,Head,52,Axial,5,5,SOFT,ASiR-V,40%,22
